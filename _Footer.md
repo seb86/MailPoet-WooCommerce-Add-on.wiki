@@ -1,0 +1,1 @@
+Developed by [Sébastien Dumont](https://sebastiendumont.com/?utm_source=github&utm_medium=link&utm_campaign=wiki)
